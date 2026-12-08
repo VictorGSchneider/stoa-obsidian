@@ -19,3 +19,7 @@ pórtico na aba vazia e mosaico atrás do grafo. As colunas somem em painéis co
 
 Edite `src/base.css` (paleta) ou `src/temple.css` (ornamentos) e rode `python3 build.py`.
 O `theme.css` é gerado.
+
+## Licença
+
+GPL-3.0. Veja [LICENSE](LICENSE).
