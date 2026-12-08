@@ -1,0 +1,168 @@
+/* Stoa: mármore, bronze, pergaminho e pedra.
+   Identidade visual do StoaLinux para o Obsidian. */
+
+body {
+  --font-text-theme: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-interface-theme: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-monospace-theme: 'EB Garamond', Georgia, 'Times New Roman', serif;
+
+  --accent-h: 36;
+  --accent-s: 47%;
+  --accent-l: 56%;
+
+  --line-height-normal: 1.7;
+  --line-height-tight: 1.4;
+  --font-ui-smaller: 13px;
+  --font-ui-small: 14px;
+  --font-ui-medium: 16px;
+
+  --h1-size: 2em;
+  --h2-size: 1.6em;
+  --h3-size: 1.35em;
+  --h4-size: 1.15em;
+  --h1-weight: 600;
+  --h2-weight: 600;
+  --h3-weight: 600;
+  --inline-title-weight: 600;
+}
+
+/* ---------- Obsidiana e mármore (só escuro: vale também no modo claro) ---------- */
+.theme-dark,
+.theme-light {
+  --color-base-00: #211e19;
+  --color-base-05: #1d1a16;
+  --color-base-10: #27231d;
+  --color-base-20: #1a1714;
+  --color-base-25: #2d2921;
+  --color-base-30: #3a352c;
+  --color-base-35: #4a4540;
+  --color-base-40: #6e6a62;
+  --color-base-50: #7a7267;
+  --color-base-60: #9e9a92;
+  --color-base-70: #a89f91;
+  --color-base-100: #d4cfc4;
+
+  --stoa-bronze: #c49a5c;
+  --stoa-gold: #d4a84b;
+  --stoa-parchment: #c4b08a;
+  --stoa-olive: #8a9a6c;
+  --stoa-laurel: #6b7f52;
+
+  --color-red-rgb: 179, 107, 90;
+  --color-orange-rgb: 196, 128, 90;
+  --color-yellow-rgb: 212, 168, 75;
+  --color-green-rgb: 138, 154, 108;
+  --color-cyan-rgb: 106, 138, 122;
+  --color-blue-rgb: 106, 138, 154;
+  --color-purple-rgb: 164, 122, 138;
+  --color-pink-rgb: 196, 128, 110;
+
+  --background-primary: var(--color-base-00);
+  --background-primary-alt: var(--color-base-10);
+  --background-secondary: var(--color-base-20);
+  --background-secondary-alt: var(--color-base-25);
+
+  --interactive-accent: var(--stoa-bronze);
+  --interactive-accent-hover: var(--stoa-gold);
+  --text-on-accent: #1a1714;
+  --text-selection: rgba(196, 154, 92, 0.35);
+}
+
+/* ---------- Elementos (ambos os modos) ---------- */
+.theme-dark,
+.theme-light {
+  --color-red: rgb(var(--color-red-rgb));
+  --color-orange: rgb(var(--color-orange-rgb));
+  --color-yellow: rgb(var(--color-yellow-rgb));
+  --color-green: rgb(var(--color-green-rgb));
+  --color-cyan: rgb(var(--color-cyan-rgb));
+  --color-blue: rgb(var(--color-blue-rgb));
+  --color-purple: rgb(var(--color-purple-rgb));
+  --color-pink: rgb(var(--color-pink-rgb));
+
+  --text-accent: var(--stoa-bronze);
+  --text-accent-hover: var(--stoa-gold);
+  --text-highlight-bg: rgba(var(--color-yellow-rgb), 0.28);
+
+  --h1-color: var(--stoa-bronze);
+  --h2-color: var(--stoa-bronze);
+  --h3-color: var(--stoa-bronze);
+  --h4-color: var(--stoa-parchment);
+  --h5-color: var(--stoa-parchment);
+  --h6-color: var(--text-muted);
+  --inline-title-color: var(--stoa-bronze);
+  --bold-color: var(--text-normal);
+  --italic-color: var(--stoa-parchment);
+
+  --link-color: var(--stoa-bronze);
+  --link-color-hover: var(--stoa-gold);
+  --link-external-color: var(--color-blue);
+  --link-external-color-hover: var(--stoa-gold);
+  --link-unresolved-color: var(--text-muted);
+
+  --blockquote-border-color: var(--stoa-bronze);
+  --blockquote-border-thickness: 3px;
+  --blockquote-color: var(--text-muted);
+
+  --hr-color: var(--color-base-40);
+  --list-marker-color: var(--stoa-bronze);
+  --checkbox-color: var(--stoa-olive);
+  --checkbox-color-hover: var(--stoa-laurel);
+  --checkbox-marker-color: var(--background-primary);
+
+  --tag-color: var(--stoa-parchment);
+  --tag-color-hover: var(--stoa-gold);
+  --tag-background: rgba(var(--color-yellow-rgb), 0.1);
+  --tag-background-hover: rgba(var(--color-yellow-rgb), 0.18);
+
+  --table-header-color: var(--stoa-bronze);
+  --table-header-weight: 600;
+
+  --code-background: var(--background-secondary);
+  --code-normal: var(--text-normal);
+  --code-comment: var(--text-faint);
+  --code-keyword: var(--stoa-bronze);
+  --code-function: var(--color-yellow);
+  --code-string: var(--color-green);
+  --code-value: var(--color-purple);
+  --code-property: var(--color-cyan);
+  --code-tag: var(--color-red);
+  --code-important: var(--color-orange);
+  --code-operator: var(--text-muted);
+  --code-punctuation: var(--text-muted);
+
+  --nav-item-color-active: var(--stoa-bronze);
+  --nav-item-background-active: rgba(var(--color-yellow-rgb), 0.1);
+  --tab-text-color-focused-active: var(--stoa-bronze);
+  --tab-text-color-focused-active-current: var(--stoa-bronze);
+
+  --graph-line: var(--color-base-35);
+  --graph-node: var(--color-base-60);
+  --graph-node-focused: var(--stoa-bronze);
+  --graph-node-tag: var(--stoa-olive);
+  --graph-node-attachment: var(--color-blue);
+  --graph-node-unresolved: var(--color-base-40);
+
+  --callout-default: var(--color-blue);
+  --callout-info: var(--color-blue);
+  --callout-todo: var(--color-blue);
+  --callout-tip: var(--color-cyan);
+  --callout-success: var(--color-green);
+  --callout-question: var(--color-yellow);
+  --callout-warning: var(--color-yellow);
+  --callout-fail: var(--color-red);
+  --callout-error: var(--color-red);
+  --callout-bug: var(--color-red);
+  --callout-example: var(--color-purple);
+  --callout-quote: var(--color-base-60);
+}
+
+.markdown-rendered blockquote,
+.cm-s-obsidian .HyperMD-quote {
+  font-style: italic;
+}
+
+.markdown-rendered h1 {
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0.2em;
+}
