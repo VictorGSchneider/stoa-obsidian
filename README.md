@@ -1,10 +1,16 @@
 # Stoa para Obsidian
 
+![Stoa](./screenshot.png)
+
+A Roman temple for your notes: Ionic columns, a dark parchment scroll, Greek key friezes, laurel and a mosaic behind the graph. Dark only. Uses EB Garamond if installed (falls back to Georgia).
+
 Tema com a identidade do StoaLinux: obsidiana, mármore e pergaminho envelhecido. Só escuro.
 
 ## Instalação
 
-Copie `manifest.json` e `theme.css` para `<vault>/.obsidian/themes/Stoa/` e escolha **Stoa** em
+Pela loja: Configurações → Aparência → Temas → Gerenciar, e busque **Stoa** (depois da publicação).
+
+Manual: copie `manifest.json` e `theme.css` para `<vault>/.obsidian/themes/Stoa/` e escolha **Stoa** em
 Configurações → Aparência → Temas.
 
 ## Fontes
